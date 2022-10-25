@@ -1,5 +1,3 @@
-# TODO
-
 Here's the list of things do to in the game.
 
 * [ ] World generation
