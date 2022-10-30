@@ -2,7 +2,7 @@ Here's the list of things do to in the game.
 
 * [ ] World generation
   * [x] Noise
-  * [ ] Player pos
+  * [x] Player pos
   * [ ] Layers
   * [ ] Forests
   * [ ] Chunks
